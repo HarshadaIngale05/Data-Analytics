@@ -1,0 +1,101 @@
+Calculate Population Variance, Sample Variance, and Standard Deviation.
+
+Given : x = [5, 10, 15, 20, 25]
+
+1. Mean
+
+mean X =(5 + 10 + 15 + 20 + 25)/5 = 75/5 = 15
+
+X            X-mean             (X-mean)^2
+5    	      -10		  100
+10	      -5                  25
+15	       0		  0
+20	       5		  25
+25	       10		  100	
+
+2. Population variance = 250/5 = 50
+
+3. Sample Variance = 250/4 = 62.4
+
+4. Population standard deviation = 7.07
+
+5. Sample standard deviation = 7.91
+
+
+2. Calculate Population Variance, Sample Variance, and Standard Deviation.
+
+Given : x = [20, 25, 30, 35, 40]
+
+1. Mean
+
+mean X =(20 + 25 + 30 + 35 + 40)/5 = 150/5 = 30
+
+X            X-mean             (X-mean)^2
+20    	      -10		  100
+25	      -5                  25
+30	       0		  0
+35	       5		  25
+40	       10		  100
+
+2. Population variance = 250/5 = 50
+
+3. Sample Variance = 250/4 = 62.4
+
+4. Population standard deviation = 7.07
+
+5. Sample standard deviation = 7.91
+
+
+3. Calculate Population Variance, Sample Variance, and Standard Deviation.
+
+Given : x = [12, 14, 16, 18, 20]
+
+1. Mean
+
+mean X =(12 + 14 + 16 + 18 + 20)/5 = 80/5 = 16
+
+X            X-mean             (X-mean)^2
+12    	      -4		  16
+14	      -2                  4
+16	       0		  0
+18	       2		  4
+20	       4		  16
+
+
+2. Population variance = 40/5 = 8
+
+3. Sample Variance = 40/4 = 10
+
+4. Population standard deviation = 2.83
+
+5. Sample standard deviation = 3.16
+
+
+4. Calculate Population Variance, Sample Variance, and Standard Deviation.
+
+Given : x = [22, 24, 26, 28, 30]
+
+1. Mean
+
+mean X =(22 + 24 + 26 + 28 + 30)/5 = 130/5 = 26
+
+X            X-mean             (X-mean)^2
+22    	      -4		  16
+24	      -2                  4
+26	       0		  0
+28	       2		  4
+30	       4		  16
+
+
+2. Population variance = 40/5 = 8
+
+3. Sample Variance = 40/4 = 10
+
+4. Population standard deviation = 2.83
+
+5. Sample standard deviation = 3.16
+
+
+
+
+
